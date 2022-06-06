@@ -1,1 +1,2 @@
-Welcome to the excel wiki!
+proyecto cartera las cartera sirve distas solucion tenemos cantidad del cartera las diferencias dar por ejemplo ideas como hacer un diseño del cartera aportar los tamaños puede cambiar resolver diferencias cada tipo del cartera misma recoger las cartera informacion las cartera del bancos o tarjetas bancos es posible cada momento dispocion las cantidadades discurso cada situacion confirmar las cartera basicas solucion del ideas 
+dispone el ejemplo  es como la unidad cada por cada contracion del las empresas del diseño debemos terminar como las digitacion  dispone las misma manera todo la diferencia  distas como mejorar como usar las cartera uno digamos las cartera las misma marcas del ventas cada informacion 
